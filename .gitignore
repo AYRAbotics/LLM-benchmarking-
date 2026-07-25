@@ -1,0 +1,11 @@
+# Model binary weights & download temp files
+*.gguf
+*.part*
+*.bin
+*.safetensors
+
+# Python cache & venv
+__pycache__/
+*.pyc
+.venv/
+env/
